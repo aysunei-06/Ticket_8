@@ -1,0 +1,37 @@
+﻿@model UpdateVM
+
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Basic form elements</h4>
+            <p class="card-description">
+                Basic form elements
+            </p>
+            <form class="forms-sample" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <img src="~/assets/images/@Model.ImageUrl" />
+                    <input asp-for="@Model.ImageUrl" type="hidden" name="@Model.ImageUrl" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Title">Title</label>
+                    <input asp-for=Title class="form-control" placeholder="Title">
+                    <span asp-validation-for="Title" style="color:red"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Description">Description</label>
+                    <input asp-for="Description" class="form-control" placeholder="Description">
+                    <span asp-validation-for="Title" style="color:red"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Photo">File upload</label>
+                    <input asp-for="Photo" class="file-upload-default">
+                    <span asp-validation-for="Photo" style="color:red"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary me-2">Submit</button>
+                <button asp-action="Index" class="btn btn-light">Back To List</button>
+            </form>
+        </div>
+    </div>
+</div>

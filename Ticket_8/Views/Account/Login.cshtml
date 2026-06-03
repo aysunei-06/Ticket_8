@@ -1,0 +1,36 @@
+﻿@model LoginVM
+<div class="main-panel">
+    <div class="content-wrapper">
+        <div class="row">
+            <div class="col-md-6 grid-margin stretch-card">
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title">Default form</h4>
+                        <p class="card-description">
+                            Register
+                        </p>
+                        <form class="forms-sample" method="post">
+                            <div class="form-group">
+                                <label asp-for="UserNameOrEmail">UserName Or Email</label>
+                                <input asp-for="UserNameOrEmail" class="form-control" placeholder="UserName Or Email">
+                                <span asp-validation-for="UserNameOrEmail" style="color:red"></span>
+
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="Password">Password</label>
+                                <input asp-for="Password" class="form-control" id="exampleInputUsername1" placeholder="Password">
+                                <span asp-validation-for="Password" style="color:red"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="IsPersistent" class="form-check-label">
+                                    <input asp-for="IsPersistent" class="form-check-input" checked>
+                                    Remember me
+                                </label>
+                                <span asp-validation-for="IsPersistent" style="color:red"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary me-2">Register</button>
+                            <button asp-action="Index" asp-controller="Home" class="btn btn-light">Cancel</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
